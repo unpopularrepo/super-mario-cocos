@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2015",
+    "module": "ES2015",
+    "strict": true,
+    "skipLibCheck": true,
+    "noImplicitAny": false,
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "experimentalDecorators": true,
+    "forceConsistentCasingInFileNames": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "declaration": false,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "db://internal/*": ["./node_modules/@cocos/creator-types/editor/packages/builder/@types/internal/*"]
+    }
+  },
+  "include": [
+    "assets/**/*",
+    "./node_modules/@cocos/creator-types/runtime-types.d.ts",
+    "./node_modules/@cocos/creator-types/editor/packages/builder/@types/public/*"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "super-mario-cocos",
+  "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "version": "1.0.0",
+  "creator": {
+    "version": "3.8.0"
+  },
+  "type": "3d",
+  "description": "A Super Mario style platformer game built with Cocos Creator 3.8",
+  "scripts": {
+    "build": "cocos-cli build"
+  },
+  "dependencies": {}
+}

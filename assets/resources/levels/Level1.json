@@ -1,0 +1,134 @@
+{
+  "name": "World 1-1",
+  "width": 200,
+  "height": 15,
+  "tileSize": 32,
+  "backgroundColor": "#5C94FC",
+  "playerStart": {
+    "x": 64,
+    "y": 128
+  },
+  "cameraLimits": {
+    "minX": 0,
+    "maxX": 6400,
+    "minY": 0,
+    "maxY": 480
+  },
+  "tiles": [
+    {"type": "ground", "x": 0, "y": 0, "width": 69},
+    {"type": "ground", "x": 72, "y": 0, "width": 14},
+    {"type": "ground", "x": 89, "y": 0, "width": 111},
+    
+    {"type": "question", "x": 16, "y": 5, "content": "coin"},
+    {"type": "brick", "x": 20, "y": 5},
+    {"type": "question", "x": 21, "y": 5, "content": "mushroom"},
+    {"type": "brick", "x": 22, "y": 5},
+    {"type": "question", "x": 23, "y": 5, "content": "coin"},
+    {"type": "brick", "x": 24, "y": 5},
+    
+    {"type": "question", "x": 22, "y": 9, "content": "coin"},
+    
+    {"type": "pipe", "x": 28, "y": 2, "height": 2},
+    {"type": "pipe", "x": 38, "y": 2, "height": 3},
+    {"type": "pipe", "x": 46, "y": 2, "height": 4},
+    {"type": "pipe", "x": 57, "y": 2, "height": 4},
+    
+    {"type": "brick", "x": 77, "y": 5},
+    {"type": "question", "x": 78, "y": 5, "content": "star"},
+    {"type": "brick", "x": 79, "y": 5},
+    
+    {"type": "brick", "x": 80, "y": 9},
+    {"type": "brick", "x": 81, "y": 9},
+    {"type": "brick", "x": 82, "y": 9},
+    {"type": "brick", "x": 83, "y": 9},
+    {"type": "brick", "x": 84, "y": 9},
+    {"type": "brick", "x": 85, "y": 9},
+    {"type": "brick", "x": 86, "y": 9},
+    {"type": "brick", "x": 87, "y": 9},
+    
+    {"type": "brick", "x": 91, "y": 9},
+    {"type": "brick", "x": 92, "y": 9},
+    {"type": "brick", "x": 93, "y": 9},
+    {"type": "question", "x": 94, "y": 9, "content": "coin"},
+    
+    {"type": "brick", "x": 94, "y": 5},
+    
+    {"type": "brick", "x": 100, "y": 5},
+    {"type": "brick", "x": 101, "y": 5},
+    {"type": "question", "x": 101, "y": 9, "content": "1up"},
+    
+    {"type": "brick", "x": 118, "y": 5},
+    {"type": "brick", "x": 119, "y": 5},
+    {"type": "brick", "x": 120, "y": 5},
+    
+    {"type": "question", "x": 129, "y": 5, "content": "coin"},
+    {"type": "question", "x": 130, "y": 9, "content": "coin"},
+    {"type": "question", "x": 131, "y": 5, "content": "coin"},
+    
+    {"type": "stair", "x": 134, "y": 2, "width": 1, "height": 1},
+    {"type": "stair", "x": 135, "y": 2, "width": 1, "height": 2},
+    {"type": "stair", "x": 136, "y": 2, "width": 1, "height": 3},
+    {"type": "stair", "x": 137, "y": 2, "width": 1, "height": 4},
+    
+    {"type": "stair", "x": 140, "y": 2, "width": 1, "height": 4},
+    {"type": "stair", "x": 141, "y": 2, "width": 1, "height": 3},
+    {"type": "stair", "x": 142, "y": 2, "width": 1, "height": 2},
+    {"type": "stair", "x": 143, "y": 2, "width": 1, "height": 1},
+    
+    {"type": "stair", "x": 148, "y": 2, "width": 1, "height": 1},
+    {"type": "stair", "x": 149, "y": 2, "width": 1, "height": 2},
+    {"type": "stair", "x": 150, "y": 2, "width": 1, "height": 3},
+    {"type": "stair", "x": 151, "y": 2, "width": 1, "height": 4},
+    {"type": "stair", "x": 152, "y": 2, "width": 1, "height": 4},
+    
+    {"type": "stair", "x": 155, "y": 2, "width": 1, "height": 4},
+    {"type": "stair", "x": 156, "y": 2, "width": 1, "height": 3},
+    {"type": "stair", "x": 157, "y": 2, "width": 1, "height": 2},
+    {"type": "stair", "x": 158, "y": 2, "width": 1, "height": 1},
+    
+    {"type": "pipe", "x": 163, "y": 2, "height": 2},
+    
+    {"type": "brick", "x": 168, "y": 5},
+    {"type": "brick", "x": 169, "y": 5},
+    {"type": "question", "x": 170, "y": 5, "content": "coin"},
+    {"type": "brick", "x": 171, "y": 5},
+    
+    {"type": "stair", "x": 181, "y": 2, "width": 1, "height": 1},
+    {"type": "stair", "x": 182, "y": 2, "width": 1, "height": 2},
+    {"type": "stair", "x": 183, "y": 2, "width": 1, "height": 3},
+    {"type": "stair", "x": 184, "y": 2, "width": 1, "height": 4},
+    {"type": "stair", "x": 185, "y": 2, "width": 1, "height": 5},
+    {"type": "stair", "x": 186, "y": 2, "width": 1, "height": 6},
+    {"type": "stair", "x": 187, "y": 2, "width": 1, "height": 7},
+    {"type": "stair", "x": 188, "y": 2, "width": 1, "height": 8},
+    {"type": "stair", "x": 189, "y": 2, "width": 1, "height": 8},
+    
+    {"type": "flagpole", "x": 190, "y": 2}
+  ],
+  "enemies": [
+    {"type": "goomba", "x": 22, "y": 2},
+    {"type": "goomba", "x": 40, "y": 2},
+    {"type": "goomba", "x": 51, "y": 2},
+    {"type": "goomba", "x": 52, "y": 2},
+    {"type": "goomba", "x": 80, "y": 2},
+    {"type": "goomba", "x": 82, "y": 2},
+    {"type": "koopa", "x": 107, "y": 2},
+    {"type": "goomba", "x": 114, "y": 2},
+    {"type": "goomba", "x": 115, "y": 2},
+    {"type": "goomba", "x": 124, "y": 2},
+    {"type": "goomba", "x": 125, "y": 2},
+    {"type": "goomba", "x": 128, "y": 2},
+    {"type": "goomba", "x": 129, "y": 2},
+    {"type": "goomba", "x": 174, "y": 2},
+    {"type": "goomba", "x": 175, "y": 2}
+  ],
+  "items": [
+    {"type": "coin", "x": 130, "y": 5},
+    {"type": "coin", "x": 131, "y": 5},
+    {"type": "coin", "x": 132, "y": 5}
+  ],
+  "castle": {
+    "x": 196,
+    "y": 2
+  }
+}
